@@ -1,0 +1,93 @@
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.budget-section {
+  background: #f0f0f0;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.alert {
+  background: #ff4444;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 3px;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.section {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.section h3 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select, button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.category {
+  background: #e9ecef;
+  padding: 5px 10px;
+  margin: 5px 0;
+  border-radius: 3px;
+}
+
+.category-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense button {
+  background: #dc3545;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.expense button:hover {
+  background: #c82333;
+}
